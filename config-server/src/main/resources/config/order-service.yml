@@ -1,0 +1,6 @@
+app:
+  cache:
+    order-ttl-minutes: 5
+  outbox:
+    poll-interval-ms: 500
+    batch-size: 50

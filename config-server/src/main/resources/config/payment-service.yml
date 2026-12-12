@@ -1,0 +1,5 @@
+app:
+  cache:
+    payment-ttl-minutes: 10
+  payment:
+    max-auto-approve-amount: 10000.00

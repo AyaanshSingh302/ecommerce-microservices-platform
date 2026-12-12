@@ -1,0 +1,3 @@
+app:
+  cache:
+    notification-ttl-minutes: 10
